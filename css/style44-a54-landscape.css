@@ -1,0 +1,361 @@
+/* Cấu hình hiển thị tối ưu riêng cho Samsung Galaxy A54 5G xoay ngang (19.5:9, chiều cao thấp + safe-area) */
+@media screen and (orientation: landscape) and (max-height: 460px) and (min-width: 640px) and (max-width: 980px) and (any-pointer: coarse) {
+  :root {
+    --a54-sal: env(safe-area-inset-left, 0px);
+    --a54-sar: env(safe-area-inset-right, 0px);
+  }
+
+  html, body {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100svh;
+  }
+
+  /* Lời chúc & Tiny giai đoạn đầu */
+  .text-layer {
+    box-sizing: border-box;
+    padding: 0 max(18px, var(--a54-sar)) 0 max(18px, var(--a54-sal));
+    letter-spacing: 1px;
+  }
+  #text-1 { font-size: clamp(20px, 7.2dvh, 34px); }
+  #text-2, #text-4 { font-size: clamp(16px, 5.4dvh, 25px); bottom: 5dvh; }
+  #text-3, #text-6, #text-7 { font-size: clamp(15px, 5dvh, 23px); top: 4.5dvh; }
+  #text-5 {
+    top: 4.5dvh;
+    left: max(0px, var(--a54-sal));
+    width: 58%;
+    font-size: clamp(15px, 5dvh, 23px);
+    line-height: 1.3;
+  }
+
+  #khung-mat { transform: scale(.56); gap: 108px; }
+  #khung-mat.me-man { transform: scale(.62); }
+  #khung-mat #tiny-intro-nudge {
+    left: calc(100% + 14px);
+    top: 14%;
+    padding: 10px 14px;
+    font-size: 20px;
+  }
+  #music-wait-hint {
+    bottom: 3.5dvh;
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+  #anh-hai-nguoi {
+    height: 82dvh;
+    max-width: 44vw;
+    right: max(2vw, var(--a54-sar));
+  }
+  #co-hoa { max-height: 36dvh; }
+
+  /* Cảnh Ước muốn & Sức khỏe */
+  #khung-mat.canh-muon { transform: translateX(-9vw) translateY(3dvh) scale(.56); }
+  #khung-mat.canh-chuc { transform: translateX(-11vw) translateY(3dvh) scale(.56); }
+
+  html.tiny-mobile #woman-scene,
+  html.tiny-mobile #woman-scene.hien-thi,
+  #woman-scene,
+  #woman-scene.hien-thi {
+    background-image: none !important;
+    background-color: transparent !important;
+    transform: none !important;
+  }
+  #woman-scene #woman-complete-mobile {
+    display: block;
+    right: max(3vw, var(--a54-sar));
+    bottom: -1dvh;
+    height: 84dvh;
+    max-width: 38vw;
+  }
+
+  #decor-want .tiny-want-oracle {
+    left: 82%;
+    top: 68%;
+    width: clamp(78px, 24dvh, 118px);
+  }
+  #decor-want .tiny-wish-constellation {
+    width: clamp(110px, 18vw, 175px);
+    opacity: .55;
+  }
+  #decor-health .tiny-health-heart {
+    width: clamp(68px, 21dvh, 102px);
+    left: max(4%, var(--a54-sal));
+    bottom: 16%;
+  }
+  #decor-health .tiny-health-ecg {
+    left: max(2%, var(--a54-sal));
+    bottom: 6%;
+    width: 34vw;
+    height: clamp(46px, 15dvh, 66px);
+  }
+
+  /* Cảnh Xinh đẹp */
+  #text-8 { top: 4dvh; font-size: clamp(16px, 5.2dvh, 24px); }
+  #khung-mat.wish-beauty { transform: translateY(3dvh) scale(.56); gap: 104px; }
+  #beauty-stage .ring { top: 53%; width: min(74dvh, 44vw); }
+  #beauty-stage .wish-floral { width: min(24vw, 220px); height: min(76dvh, 300px); }
+  #beauty-stage .butterfly-wrap { width: clamp(44px, 14dvh, 68px); }
+
+  /* Cảnh Giữ nụ cười */
+  #text-9 { top: 3.5dvh; font-size: clamp(16px, 5.2dvh, 24px); }
+  #khung-mat.wish-smile { transform: translateX(-18vw) translateY(1dvh) scale(.55); gap: 96px; }
+  #smile-stage .waguri-figure {
+    height: 86dvh;
+    max-width: 36vw;
+    right: max(1vw, var(--a54-sar));
+    bottom: -1dvh;
+  }
+  #smile-stage .smile-ornament { width: min(20vw, 170px); height: 38dvh; }
+  #tiny-lyric-zone { left: 26%; top: 66%; width: 39%; height: 29%; }
+  #tiny-lyric-zone .lyric-line { font-size: clamp(12px, 3.8dvh, 16px); line-height: 1.18; }
+  #tiny-lyric-zone .lyric-line.compact { font-size: clamp(11px, 3.3dvh, 14px); }
+
+  /* Cảnh Cỏ 4 lá & May mắn */
+  #text-10, #text-11 { top: 4dvh; font-size: clamp(15px, 5dvh, 23px); }
+  #khung-mat.wish-clover { transform: translate(-8vw, 3dvh) scale(.54); gap: 94px; }
+  #clover-stage .clover-sample-garden {
+    width: min(20vw, 44dvh, 152px);
+    top: 22%;
+    right: max(5%, var(--a54-sar));
+  }
+  #clover-stage .clover-halo { width: min(76dvh, 46vw); height: min(76dvh, 46vw); }
+  #clover-stage .clover-aura-ring { width: min(56dvh, 34vw); height: min(56dvh, 34vw); }
+  #khung-mat.wish-clover.gift-centered,
+  #khung-mat.wish-clover.wish-luck {
+    transform: translate(0, 3dvh) scale(.55) !important;
+    gap: 100px !important;
+  }
+  #text-12 { top: 4dvh; font-size: clamp(16px, 5.2dvh, 25px); line-height: 1.24; }
+  #luck-stage .luck-bg-clover { left: 77%; top: 64%; width: min(20vw, 44dvh, 168px); }
+
+  /* Cảnh Câu hỏi */
+  #text-13 { top: 4.5dvh; font-size: clamp(18px, 6dvh, 28px) !important; }
+  #khung-mat.question-one-eye,
+  #khung-mat.wish-clover.wish-luck.question-one-eye {
+    animation: none !important;
+    transform: translate(0, 5dvh) rotate(0deg) scale(.55) !important;
+    gap: 100px !important;
+  }
+
+  /* Cảnh Chia sẻ & Máy bay */
+  #share-flight-scene {
+    padding: 6px max(16px, var(--a54-sar)) 6px max(16px, var(--a54-sal));
+    justify-content: space-evenly;
+  }
+  #share-flight-scene .share-flight-heading { margin: 0; }
+  #share-flight-scene .share-flight-heading h2 { font-size: clamp(15px, 4.7dvh, 24px); line-height: 1.18; }
+  #share-flight-scene .share-heading-crossfade { min-height: 2.35em; }
+  #share-flight-scene .share-tiny { height: clamp(50px, 16.5dvh, 68px); margin: 0 auto; }
+  #share-tiny #khung-mat {
+    --real-eye: clamp(34px, 10.5dvh, 46px);
+    gap: clamp(28px, 5vw, 46px) !important;
+    height: calc(var(--real-eye) + 18px) !important;
+  }
+  #share-tiny #khung-mat .truc-x { height: calc(var(--real-eye) + 18px) !important; }
+  #share-tiny #khung-mat .ma-hong {
+    top: calc(var(--real-eye) + 2px) !important;
+    font-size: clamp(10px, 3dvh, 13px) !important;
+  }
+  #share-tiny.share-tiny-look #khung-mat .truc-x {
+    transform: translate(-12px, 10px) rotate(-13deg) !important;
+  }
+  #share-flight-scene .share-flight-device {
+    width: min(760px, 90vw);
+    height: clamp(118px, 41dvh, 174px);
+    margin-top: 0;
+  }
+  #share-flight-scene .share-flight-ground { bottom: 16px; }
+  #share-flight-scene .share-fuel-button {
+    left: 5%;
+    bottom: 17px;
+    width: clamp(104px, 20%, 168px);
+    height: clamp(92px, 76%, 138px);
+    border-radius: 18px;
+    padding: 5px;
+  }
+  #share-flight-scene .share-fuel-words { top: 34%; padding: 4px 0; }
+  #share-flight-scene .share-fuel-words strong { font-size: clamp(15px, 4.5dvh, 22px); }
+  #share-flight-scene .share-fuel-meter { right: 8px; top: 7px; font-size: 10px; }
+  #share-flight-scene .share-fuel-nozzle {
+    left: calc(5% + clamp(104px, 20%, 168px) - 3px);
+    bottom: calc(17px + clamp(92px, 76%, 138px) * .48);
+    width: 20px;
+    height: 12px;
+  }
+  #share-flight-scene .share-fuel-hose {
+    left: calc(5% + clamp(104px, 20%, 168px) + 7px);
+    right: 27%;
+    bottom: 38px;
+    height: clamp(66px, 22dvh, 94px);
+  }
+  #share-flight-scene .share-aircraft-stand {
+    right: 2%;
+    bottom: 17px;
+    width: 28%;
+    max-width: 220px;
+    height: 78%;
+    min-height: 92px;
+  }
+  #share-flight-scene .share-flight-status {
+    margin: 2px 0 0;
+    min-height: 18px;
+    font-size: clamp(11px, 3.3dvh, 14px);
+    line-height: 1.22;
+  }
+  .tiny-copy-toast { top: 10px; padding: 7px 16px; font-size: 13px; }
+
+  /* Cảnh Mắt long lanh & Xe tự hành */
+  #tiny-reality-scene {
+    padding: 0 max(14px, var(--a54-sar)) 0 max(14px, var(--a54-sal));
+  }
+  #tiny-reality-scene .reality-portal { width: min(76dvh, 48vw); top: 40%; }
+  #tiny-reality-scene .reality-face {
+    height: clamp(92px, 32dvh, 134px);
+    margin-bottom: 2px;
+    top: clamp(-24px, -6dvh, -10px);
+  }
+  #tiny-reality-eye-host #khung-mat {
+    --reality-eye-size: clamp(50px, 15.5dvh, 72px);
+    gap: clamp(24px, 5vw, 48px) !important;
+    height: calc(var(--reality-eye-size) + 28px) !important;
+  }
+  #tiny-reality-eye-host #khung-mat .truc-x {
+    height: calc(var(--reality-eye-size) + 22px) !important;
+  }
+  #tiny-reality-eye-host #khung-mat .ma-hong {
+    top: calc(var(--reality-eye-size) + 4px) !important;
+    font-size: clamp(10px, 3dvh, 14px) !important;
+  }
+  #tiny-reality-scene .reality-mouth {
+    bottom: -2px;
+    width: clamp(32px, 10dvh, 42px);
+    height: clamp(26px, 8dvh, 34px);
+  }
+  #tiny-reality-scene .reality-message {
+    top: clamp(-20px, -5dvh, -8px);
+    font-size: clamp(16px, 4.9dvh, 25px);
+    line-height: 1.22;
+    max-width: min(88vw, 720px);
+  }
+  #tiny-reality-scene .reality-underscript {
+    position: relative;
+    top: clamp(-14px, -3.5dvh, -4px);
+    margin-top: 4px;
+    font-size: clamp(10px, 3dvh, 13px);
+    line-height: 1.3;
+  }
+  #tiny-reality-scene .reality-moon-walk { height: clamp(78px, 24dvh, 112px); }
+  #tiny-reality-scene .reality-heart-float { font-size: clamp(16px, 5dvh, 24px); }
+
+  /* Cảnh Cửa hàng nữ & Modal sản phẩm */
+  #tiny-shop-scene {
+    padding-left: var(--a54-sal);
+    padding-right: var(--a54-sar);
+  }
+  #shop-tiny-host {
+    left: max(4%, var(--a54-sal));
+    top: 10px;
+    width: 132px;
+    height: 84px;
+    --shop-eye: 42px;
+  }
+  #shop-tiny-host #khung-mat {
+    gap: 14px !important;
+    height: calc(var(--shop-eye) + 18px) !important;
+  }
+  #shop-tiny-host #khung-mat .truc-x { height: calc(var(--shop-eye) + 18px) !important; }
+  #shop-tiny-host #khung-mat .ma-hong {
+    top: calc(var(--shop-eye) + 2px) !important;
+    font-size: 11px !important;
+  }
+  #tiny-shop-scene .shop-heading {
+    top: 12px;
+    left: 20%;
+    right: 8%;
+    font-size: clamp(17px, 5.2dvh, 24px);
+    line-height: 1.22;
+  }
+  #tiny-shop-scene .shop-magic-vines { display: none; }
+  #tiny-shop-scene .shop-display {
+    margin: clamp(108px, 31dvh, 132px) auto 24px;
+    width: min(92vw, 760px);
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #tiny-shop-scene .shop-awning {
+    height: 44px;
+    top: -18px;
+    background: repeating-linear-gradient(90deg, var(--stall-accent) 0 22px, #fff3ff 22px 44px);
+  }
+  #tiny-shop-scene .shop-woodbar { inset: 22px 10px 10px; }
+  #tiny-shop-scene .shop-lamp { top: 28px; width: 7px; height: 10px; }
+  #tiny-shop-scene .shop-stall::before { top: 24px; left: 10px; right: 10px; }
+  #tiny-shop-scene .shop-stall-content { padding: 38px 12px 14px; gap: 6px; }
+  #tiny-shop-scene .shop-emblem { width: 28px; height: 28px; }
+  #tiny-shop-scene .shop-stall h3 { font-size: clamp(16px, 4.8dvh, 21px); }
+  #tiny-shop-scene .shop-stall-motto { font-size: 12px; margin: -2px 0 4px; }
+  #tiny-shop-scene .shop-products { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  #tiny-shop-scene .shop-product { min-height: 118px; padding: 8px 6px; gap: 4px; border-radius: 14px; }
+  #tiny-shop-scene .shop-product-thumb { height: 60px; width: 100%; }
+  #tiny-shop-scene .shop-product-name { font-size: 12px; line-height: 1.2; }
+  #tiny-shop-scene .shop-product-price { font-size: 12px; }
+  #tiny-shop-scene .shop-product-link { font-size: 10px; }
+
+  #tiny-shop-scene.shop-modal-active #shop-tiny-host {
+    position: fixed !important;
+    left: max(8px, var(--a54-sal));
+    top: 50%;
+    transform: translateY(-50%) scale(.64) !important;
+    z-index: 66;
+  }
+  #shop-product-modal {
+    align-items: center;
+    padding: 10px max(14px, var(--a54-sar)) 10px max(14px, var(--a54-sal));
+  }
+  #shop-product-modal .shop-modal-tiny-bubble { display: none !important; }
+  #shop-product-modal .shop-modal-card {
+    width: min(74vw, 490px);
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+    padding: 14px 18px;
+    border-radius: 20px;
+  }
+  #shop-product-modal .shop-modal-grid { grid-template-columns: 118px minmax(0, 1fr); gap: 14px; }
+  #shop-product-modal .shop-modal-thumb { min-height: 112px; height: 112px; }
+  #shop-product-modal .shop-modal-kicker { margin-bottom: 4px; font-size: 11px; }
+  #shop-product-modal .shop-modal-title { font-size: 17px; margin-bottom: 5px; }
+  #shop-product-modal .shop-modal-price { font-size: 16px; margin-bottom: 6px; }
+  #shop-product-modal .shop-modal-random { font-size: 13px; line-height: 1.35; }
+  #shop-product-modal .shop-modal-actions { margin-top: 10px; justify-content: flex-end; }
+  #shop-product-modal .shop-modal-buy { padding: 9px 18px; min-width: 104px; font-size: 14px; }
+}
+
+/* Nhánh phụ siêu thấp khi thanh địa chỉ trình duyệt hiện trên Galaxy A54 xoay ngang */
+@media screen and (orientation: landscape) and (max-height: 335px) and (min-width: 640px) and (max-width: 980px) and (any-pointer: coarse) {
+  #khung-mat { transform: scale(.48); }
+  #khung-mat.me-man { transform: scale(.53); }
+  #khung-mat.canh-muon { transform: translateX(-9vw) translateY(3dvh) scale(.49); }
+  #khung-mat.canh-chuc { transform: translateX(-11vw) translateY(3dvh) scale(.49); }
+  #khung-mat.wish-beauty { transform: translateY(3dvh) scale(.49); }
+  #khung-mat.wish-smile { transform: translateX(-18vw) translateY(1dvh) scale(.48); }
+  #khung-mat.wish-clover { transform: translate(-8vw, 3dvh) scale(.48); }
+  #khung-mat.wish-clover.gift-centered,
+  #khung-mat.wish-clover.wish-luck,
+  #khung-mat.question-one-eye,
+  #khung-mat.wish-clover.wish-luck.question-one-eye {
+    transform: translate(0, 4dvh) rotate(0deg) scale(.50) !important;
+  }
+
+  #share-flight-scene .share-tiny { height: 46px; }
+  #share-tiny #khung-mat { --real-eye: 32px; }
+  #share-flight-scene .share-flight-device { height: 110px; }
+  #share-flight-scene .share-fuel-button { height: 84px; }
+
+  #tiny-reality-scene .reality-face { height: 84px; }
+  #tiny-reality-eye-host #khung-mat { --reality-eye-size: 46px; }
+  #tiny-reality-scene .reality-moon-walk { height: 70px; }
+
+  #shop-tiny-host { height: 70px; --shop-eye: 36px; }
+  #tiny-shop-scene .shop-display { margin-top: 94px; }
+  #tiny-shop-scene .shop-product { min-height: 104px; }
+  #tiny-shop-scene .shop-product-thumb { height: 48px; }
+}

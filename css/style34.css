@@ -1,0 +1,6 @@
+
+/* Safari on iPhone/iPad may render VP9 transparency as an opaque tinted rectangle.
+   WebP is independently decoded and contains genuine RGBA frames. */
+#smile-stage .waguri-image-fallback {display:none;pointer-events:none;}
+html.tiny-waguri-image-mode #smile-stage #waguri-smile-video {display:none!important;}
+html.tiny-waguri-image-mode #smile-stage .waguri-image-fallback {display:block;}
